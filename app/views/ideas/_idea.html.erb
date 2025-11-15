@@ -1,0 +1,20 @@
+<div id="<%= dom_id idea %>">
+  <p>
+    <strong>Name:</strong>
+    <%= idea.name %>
+  </p>
+
+  <p>
+    <strong>Description:</strong>
+    <%= idea.description %>
+  </p>
+
+  <%# 画像が存在する場合のみ表示する %>
+  <% if idea.picture.present? %>
+    <p>
+      <strong>Picture:</strong>
+      <%= image_tag idea.picture.url, style: "max-width: 400px;" %>
+    </p>
+  <% end %>
+
+</div>
